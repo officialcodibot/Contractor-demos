@@ -4,14 +4,57 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <title>Lone Star Sample Roofing — Roof Repair &amp; Replacement in Dallas, TX</title>
-  <meta name="description" content="Instant roofing estimates in Dallas, TX: roof repair, roof replacement, storm and hail damage inspection, and gutters.">
-  <meta name="theme-color" content="#13294b">
+  <title>Lone Star Sample Roofing — Roof Repair, Hail Damage &amp; Replacement in Dallas, TX</title>
+  <meta name="description" content="Instant roofing price ranges for Dallas homes: roof repair, hail and storm damage, roof replacement and gutters. Free inspection to confirm the final price.">
+  <meta name="theme-color" content="#1c1f22">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%23b3261e'/%3E%3Cpath d='M6 19 18 9l12 10' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RoofingContractor",
+    "name": "Lone Star Sample Roofing",
+    "description": "Fictional demo business: roof repair, roof replacement, storm and hail damage inspection, and gutters in Dallas, TX.",
+    "telephone": "+1-214-555-0100",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Dallas",
+      "addressRegion": "TX",
+      "addressCountry": "US"
+    },
+    "areaServed": [
+      { "@type": "City", "name": "Dallas" },
+      { "@type": "City", "name": "Irving" },
+      { "@type": "City", "name": "Garland" },
+      { "@type": "City", "name": "Mesquite" },
+      { "@type": "City", "name": "Richardson" },
+      { "@type": "City", "name": "Plano" },
+      { "@type": "City", "name": "Carrollton" },
+      { "@type": "City", "name": "Grand Prairie" },
+      { "@type": "City", "name": "Farmers Branch" },
+      { "@type": "City", "name": "University Park" },
+      { "@type": "City", "name": "Highland Park" }
+    ],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "07:00",
+        "closes": "18:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "08:00",
+        "closes": "13:00"
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -23,127 +66,156 @@
   <header class="site-header">
     <div class="wrap">
       <a class="logo" href="#top">
-        <svg class="logo-mark" width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
-          <rect width="34" height="34" rx="8" fill="#13294b"/>
-          <path d="M5 18 17 8l12 10" fill="none" stroke="#f97316" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M9 17v9h16v-9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/>
-          <path d="m17 14.5 1.1 2.3 2.5.3-1.8 1.8.4 2.5-2.2-1.2-2.2 1.2.4-2.5-1.8-1.8 2.5-.3z" fill="#fff"/>
+        <svg class="logo-mark" width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+          <rect width="36" height="36" rx="9" fill="#b3261e"/>
+          <path d="M6 19 18 9l12 10" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="m18 16.2 1.3 2.7 3 .4-2.2 2.1.5 3-2.6-1.4-2.6 1.4.5-3-2.2-2.1 3-.4z" fill="#f5f0e8"/>
         </svg>
-        <span>Lone Star <strong>Sample Roofing</strong></span>
+        <span class="logo-text">Lone Star<span>Sample Roofing</span></span>
       </a>
       <nav class="header-actions" aria-label="Contact">
-        <a class="btn btn-outline btn-sm" href="sms:+12145550100">Text us</a>
+        <a class="btn btn-ghost btn-sm" href="sms:+12145550100">Text us</a>
         <a class="btn btn-primary btn-sm" href="tel:+12145550100">Call (214) 555-0100</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <!-- HERO -->
+    <!-- HERO (calculator-first) -->
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">Roofing in Dallas, TX</p>
-          <h1 id="hero-title">Roof repair &amp; replacement in Dallas — see your price in 30 seconds</h1>
-          <p class="hero-sub">Answer four quick questions to get an instant estimate for your roof, then book a free inspection to confirm the final price.</p>
-          <a class="btn btn-primary btn-lg" href="#estimate" data-start-estimate>Get my instant estimate</a>
-          <a class="rating-chip" href="#reviews">
+          <!-- TODO: Google Maps URL — replace href="#reviews" with the client's Google Maps listing URL -->
+          <a class="g-badge" href="#reviews">
+            <span class="g-badge-score">4.8</span>
             <span class="stars" aria-hidden="true"><span class="stars-fill" style="width:96%"></span></span>
-            <span><strong>4.8</strong> from 127 Google reviews</span>
+            <span class="g-badge-text">127 Google reviews</span>
           </a>
+          <p class="eyebrow">
+            <svg viewBox="0 0 24 12" width="24" height="12" aria-hidden="true"><path d="M2 11 12 2l10 9"/></svg>
+            Dallas roofing · North Texas storm season
+          </p>
+          <h1 id="hero-title">Hail-hit roof? See your Dallas price in 30 seconds.</h1>
+          <p class="hero-sub">Repairs, hail damage, new roofs and gutters. Tap through a few questions, then book a free inspection to confirm.</p>
+          <a class="btn btn-primary btn-lg" href="#estimate" data-start-estimate>Get my instant estimate</a>
         </div>
-        <div class="hero-art" aria-hidden="true">
-          <svg viewBox="0 0 320 240" width="320" height="240">
-            <circle cx="262" cy="52" r="26" fill="#fdba74"/>
-            <path d="M0 210h320v30H0z" fill="#cbd5e1"/>
-            <path d="M58 120h204v92H58z" fill="#fff" stroke="#13294b" stroke-width="4"/>
-            <path d="M34 128 160 40l126 88" fill="#f97316" stroke="#13294b" stroke-width="4" stroke-linejoin="round"/>
-            <path d="M68 120 160 56l92 64" fill="none" stroke="#c2410c" stroke-width="3" stroke-dasharray="10 8"/>
-            <path d="M90 104 160 74l70 30" fill="none" stroke="#c2410c" stroke-width="3" stroke-dasharray="10 8"/>
-            <rect x="140" y="150" width="40" height="62" rx="3" fill="#13294b"/>
-            <rect x="82" y="146" width="38" height="32" rx="3" fill="#bfdbfe" stroke="#13294b" stroke-width="3"/>
-            <rect x="200" y="146" width="38" height="32" rx="3" fill="#bfdbfe" stroke="#13294b" stroke-width="3"/>
-            <path d="M210 44h20v34l-20-14z" fill="#13294b"/>
-          </svg>
-        </div>
-      </div>
-    </section>
 
-    <!-- QUOTE CALCULATOR -->
-    <section class="estimate" id="estimate" aria-labelledby="estimate-title">
-      <div class="wrap">
-        <div class="calc-card">
-          <h2 id="estimate-title">Your instant roofing estimate</h2>
-          <div class="calc-progress" data-calc-progress>
-            <p class="calc-step-count" data-step-count>Step 1 of 4</p>
-            <div class="progress-track" aria-hidden="true"><div class="progress-bar" data-progress-bar></div></div>
+        <!-- QUOTE CALCULATOR -->
+        <div class="calc-card" id="estimate" role="region" aria-labelledby="estimate-title">
+          <div class="calc-head">
+            <h2 id="estimate-title">Instant roofing estimate</h2>
+            <div class="calc-progress" data-calc-progress>
+              <p class="calc-step-count" data-step-count>Step 1 of 5</p>
+              <div class="progress-track" aria-hidden="true"><div class="progress-bar" data-progress-bar></div></div>
+            </div>
           </div>
 
           <noscript><p class="noscript">The instant estimate needs JavaScript. You can still send your details below, or call (214) 555-0100.</p></noscript>
 
-          <!-- Step 1: service -->
-          <fieldset class="calc-step" data-step="service">
-            <legend tabindex="-1">What do you need?</legend>
-            <div class="options">
-              <button type="button" class="opt" data-value="repair">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg>
-                Roof repair
-              </button>
-              <button type="button" class="opt" data-value="replacement">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12 12 4l9 8M5 10.5V20h14v-9.5"/></svg>
-                Roof replacement
-              </button>
-              <button type="button" class="opt" data-value="storm">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 15a4 4 0 0 1 .5-8A5.5 5.5 0 0 1 18 8a3.5 3.5 0 0 1 0 7M11 13l-2 4h4l-2 4"/></svg>
-                Storm / hail damage
-              </button>
-              <button type="button" class="opt" data-value="gutters">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM17 11v9"/></svg>
-                Gutters
+          <div class="calc-body">
+            <!-- Step 1: service -->
+            <fieldset class="calc-step" data-step="service">
+              <legend tabindex="-1">What does your roof need?</legend>
+              <div class="options options-grid">
+                <button type="button" class="opt" data-value="repair">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg>
+                  <span>Roof repair</span>
+                </button>
+                <button type="button" class="opt" data-value="storm">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 14a4 4 0 0 1 .5-8A5.5 5.5 0 0 1 18 7a3.5 3.5 0 0 1 0 7M8 18v.01M12 20v.01M16 18v.01M10 16v.01M14 16v.01"/></svg>
+                  <span>Hail / storm damage</span>
+                </button>
+                <button type="button" class="opt" data-value="replacement">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12 12 4l9 8M5 10.5V20h14v-9.5M9 20v-6h6v6"/></svg>
+                  <span>New roof</span>
+                </button>
+                <button type="button" class="opt" data-value="gutters">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM17 11v7M15 21h4"/></svg>
+                  <span>Gutters</span>
+                </button>
+              </div>
+            </fieldset>
+
+            <!-- Step 2: roof size -->
+            <fieldset class="calc-step" data-step="size" hidden>
+              <legend tabindex="-1">About how big is your home?</legend>
+              <div class="options">
+                <button type="button" class="opt opt-row" data-value="small"><span>Under 1,500 sq ft</span></button>
+                <button type="button" class="opt opt-row" data-value="medium"><span>1,500–2,500 sq ft</span></button>
+                <button type="button" class="opt opt-row" data-value="large"><span>2,500+ sq ft</span></button>
+              </div>
+              <p class="hint">Not sure? Your home's floor area is close enough.</p>
+            </fieldset>
+
+            <!-- Step 3: material -->
+            <fieldset class="calc-step" data-step="material" hidden>
+              <legend tabindex="-1">What's on your roof now?</legend>
+              <div class="options">
+                <button type="button" class="opt opt-row" data-value="asphalt">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18M3 13h18M3 18h18M8 8v5M15 8v5M5 13v5M12 13v5M18 13v5"/></svg>
+                  <span>Asphalt shingle</span>
+                </button>
+                <button type="button" class="opt opt-row" data-value="metal">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v16M9 4v16M14 4v16M19 4v16"/></svg>
+                  <span>Metal</span>
+                </button>
+                <button type="button" class="opt opt-row" data-value="tile">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0M3 16a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/></svg>
+                  <span>Clay or concrete tile</span>
+                </button>
+              </div>
+            </fieldset>
+
+            <!-- Step 4: stories / pitch -->
+            <fieldset class="calc-step" data-step="height" hidden>
+              <legend tabindex="-1">How tall and steep is it?</legend>
+              <div class="options">
+                <button type="button" class="opt opt-row" data-value="low">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 14 12 9l10 5M5 13v7h14v-7"/></svg>
+                  <span>1 story, gentle slope</span>
+                </button>
+                <button type="button" class="opt opt-row" data-value="mid">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12 12 4l9 8M5 10v10h14V10M5 15h14"/></svg>
+                  <span>2 stories <em>or</em> a steep slope</span>
+                </button>
+                <button type="button" class="opt opt-row" data-value="high">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 10 12 2l7 8M6 9v13h12V9M6 15.5h12"/></svg>
+                  <span>2+ stories <em>and</em> steep</span>
+                </button>
+              </div>
+            </fieldset>
+
+            <!-- Step 5: urgency -->
+            <fieldset class="calc-step" data-step="urgency" hidden>
+              <legend tabindex="-1">How soon do you need us?</legend>
+              <div class="options">
+                <button type="button" class="opt opt-row" data-value="emergency">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s-6 7-6 11a6 6 0 0 0 12 0c0-4-6-11-6-11z"/></svg>
+                  <span>It's leaking now</span>
+                </button>
+                <button type="button" class="opt opt-row" data-value="soon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"/></svg>
+                  <span>Within 2 weeks</span>
+                </button>
+                <button type="button" class="opt opt-row" data-value="planning">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v5l3 2M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/></svg>
+                  <span>Just planning ahead</span>
+                </button>
+              </div>
+            </fieldset>
+
+            <div class="calc-nav" data-calc-nav hidden>
+              <button type="button" class="btn-link" data-back>
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+                Back
               </button>
             </div>
-          </fieldset>
 
-          <!-- Step 2: roof size -->
-          <fieldset class="calc-step" data-step="size" hidden>
-            <legend tabindex="-1">How big is your roof?</legend>
-            <div class="options options-stack">
-              <button type="button" class="opt" data-value="small">Under 1,500 sq ft</button>
-              <button type="button" class="opt" data-value="medium">1,500–2,500 sq ft</button>
-              <button type="button" class="opt" data-value="large">2,500+ sq ft</button>
-            </div>
-            <p class="hint">Not sure? Use your home's floor area as a rough guide.</p>
-          </fieldset>
-
-          <!-- Step 3: material -->
-          <fieldset class="calc-step" data-step="material" hidden>
-            <legend tabindex="-1">What's your roof made of?</legend>
-            <div class="options options-stack">
-              <button type="button" class="opt" data-value="asphalt">Asphalt shingle</button>
-              <button type="button" class="opt" data-value="metal">Metal</button>
-              <button type="button" class="opt" data-value="tile">Tile</button>
-            </div>
-          </fieldset>
-
-          <!-- Step 4: urgency -->
-          <fieldset class="calc-step" data-step="urgency" hidden>
-            <legend tabindex="-1">How soon do you need it?</legend>
-            <div class="options options-stack">
-              <button type="button" class="opt" data-value="emergency">Emergency — it's leaking now</button>
-              <button type="button" class="opt" data-value="soon">Within 2 weeks</button>
-              <button type="button" class="opt" data-value="planning">Just planning</button>
-            </div>
-          </fieldset>
-
-          <div class="calc-nav" data-calc-nav hidden>
-            <button type="button" class="btn-link" data-back>&larr; Back</button>
-          </div>
-
-          <!-- Result + lead form -->
-          <div class="calc-result" data-result aria-live="polite">
-            <div data-result-summary hidden>
+            <!-- Result -->
+            <p class="sr-only" aria-live="polite" data-live></p>
+            <div class="calc-result" data-result-summary tabindex="-1" hidden>
               <p class="result-label">Your estimated price range</p>
-              <p class="result-range" data-range>$0 – $0</p>
+              <p class="result-range" data-range aria-hidden="true"><span data-low>$0</span><span class="dash">–</span><span data-high>$0</span></p>
               <p class="result-note"><strong>Estimate only — final price confirmed after a free inspection.</strong></p>
               <ul class="result-summary" data-summary></ul>
               <div class="result-actions">
@@ -154,7 +226,7 @@
                 <button type="button" class="btn-link" data-restart>Start over</button>
               </div>
               <h3 class="form-title">Book your free inspection</h3>
-              <p class="form-intro">Send your details and we'll call you back at a time that suits you.</p>
+              <p class="form-intro">Send your details and we'll call at the time that suits you.</p>
             </div>
 
             <form class="lead-form" name="quote-sample-roofing-dallas" method="POST" action="/sample-roofing-dallas/?sent=1#estimate" data-netlify="true" netlify-honeypot="bot-field" data-lead-form>
@@ -162,6 +234,7 @@
               <input type="hidden" name="service" value="">
               <input type="hidden" name="roof_size" value="">
               <input type="hidden" name="material" value="">
+              <input type="hidden" name="stories_pitch" value="">
               <input type="hidden" name="urgency" value="">
               <input type="hidden" name="estimate" value="">
               <p class="hp">
@@ -174,7 +247,8 @@
               </div>
               <div class="field">
                 <label for="lf-phone">Phone number</label>
-                <input id="lf-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+                <input id="lf-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="lf-phone-hint">
+                <span class="field-hint" id="lf-phone-hint">e.g. (214) 555-0123</span>
               </div>
               <div class="field">
                 <label for="lf-email">Email <span class="optional">(optional)</span></label>
@@ -183,15 +257,15 @@
               <div class="field">
                 <label for="lf-zip">ZIP code</label>
                 <input id="lf-zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{5}(-[0-9]{4})?" maxlength="10" required aria-describedby="lf-zip-hint">
-                <span class="field-hint" id="lf-zip-hint">5 digits, e.g. 75201</span>
+                <span class="field-hint" id="lf-zip-hint">5 digits, e.g. 75218</span>
               </div>
               <div class="field">
                 <label for="lf-time">Best time to call</label>
                 <select id="lf-time" name="best_time" required>
                   <option value="">Choose a time</option>
-                  <option>Morning (8am–12pm)</option>
-                  <option>Afternoon (12pm–5pm)</option>
-                  <option>Evening (5pm–8pm)</option>
+                  <option>Morning (7am–12pm)</option>
+                  <option>Afternoon (12pm–6pm)</option>
+                  <option>Saturday morning</option>
                   <option>Any time</option>
                 </select>
               </div>
@@ -204,139 +278,182 @@
     </section>
 
     <!-- SERVICES -->
-    <section id="services" aria-labelledby="services-title">
+    <section class="services" id="services" aria-labelledby="services-title">
       <div class="wrap">
-        <h2 id="services-title">Roofing services</h2>
-        <p class="section-intro">Homes across Dallas and nearby areas.</p>
+        <p class="kicker">Services</p>
+        <h2 id="services-title">Built for North Texas weather</h2>
+        <p class="section-intro">Spring hail, summer heat that bakes shingles, and sudden downpours — Dallas roofs take a beating. Here's what we handle.</p>
         <ul class="cards">
+          <li class="card">
+            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 14a4 4 0 0 1 .5-8A5.5 5.5 0 0 1 18 7a3.5 3.5 0 0 1 0 7M8 18v.01M12 20v.01M16 18v.01M10 16v.01M14 16v.01"/></svg></span>
+            <h3>Hail &amp; storm damage</h3>
+            <p>After a storm rolls through, we check for bruised or cracked shingles, dented vents and damaged gutters, and walk you through what we find.</p>
+            <a class="card-link" href="#estimate" data-preselect="storm">Estimate storm repairs <span aria-hidden="true">→</span></a>
+          </li>
           <li class="card">
             <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></span>
             <h3>Roof repair</h3>
-            <p>Leaks, missing or damaged shingles, flashing and vents. We find the cause and fix it.</p>
-            <a class="card-link" href="#estimate" data-preselect="repair">Estimate a repair</a>
+            <p>Leaks, wind-lifted or missing shingles, flashing around chimneys and vents. We find the cause, not just the drip.</p>
+            <a class="card-link" href="#estimate" data-preselect="repair">Estimate a repair <span aria-hidden="true">→</span></a>
           </li>
           <li class="card">
-            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12 12 4l9 8M5 10.5V20h14v-9.5"/></svg></span>
-            <h3>Roof replacement</h3>
-            <p>A full new roof in asphalt shingle, metal or tile, with a clear written quote before work starts.</p>
-            <a class="card-link" href="#estimate" data-preselect="replacement">Estimate a new roof</a>
+            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12 12 4l9 8M5 10.5V20h14v-9.5M9 20v-6h6v6"/></svg></span>
+            <h3>New roof</h3>
+            <p>When storms and Texas summers have worn a roof out: asphalt shingle, metal or tile, with a clear written quote before work starts.</p>
+            <a class="card-link" href="#estimate" data-preselect="replacement">Estimate a new roof <span aria-hidden="true">→</span></a>
           </li>
           <li class="card">
-            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 15a4 4 0 0 1 .5-8A5.5 5.5 0 0 1 18 8a3.5 3.5 0 0 1 0 7M11 13l-2 4h4l-2 4"/></svg></span>
-            <h3>Storm &amp; hail damage inspection</h3>
-            <p>After a storm, we check your roof for hail and wind damage and explain exactly what we find.</p>
-            <a class="card-link" href="#estimate" data-preselect="storm">Estimate storm repairs</a>
-          </li>
-          <li class="card">
-            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6h18v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM17 11v9"/></svg></span>
+            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6h18v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM17 11v7M15 21h4"/></svg></span>
             <h3>Gutters</h3>
-            <p>New gutters, gutter repairs and downspouts to carry water away from your roof and foundation.</p>
-            <a class="card-link" href="#estimate" data-preselect="gutters">Estimate gutters</a>
+            <p>Gutters and downspouts that keep heavy rain off your walls and away from your foundation — important on Dallas clay soil.</p>
+            <a class="card-link" href="#estimate" data-preselect="gutters">Estimate gutters <span aria-hidden="true">→</span></a>
           </li>
         </ul>
       </div>
     </section>
 
-    <!-- WHY CHOOSE US -->
-    <section class="alt" id="why" aria-labelledby="why-title">
+    <!-- WHY CHOOSE US (themes from customer reviews) -->
+    <section class="why" id="why" aria-labelledby="why-title">
       <div class="wrap">
-        <h2 id="why-title">Why choose Lone Star Sample Roofing</h2>
+        <p class="kicker">Why choose us</p>
+        <h2 id="why-title">What Dallas homeowners say about us</h2>
         <ul class="why-list">
           <li>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-            <div><h3>A price range up front</h3><p>See a realistic estimate online before anyone visits your home.</p></div>
+            <span class="why-num" aria-hidden="true">01</span>
+            <h3>Out fast after a storm</h3>
+            <p class="why-quote">“They came out the day after the hail storm”</p>
+            <p class="why-src">Maria G. · Sample review</p>
           </li>
           <li>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-            <div><h3>Free inspection</h3><p>We confirm the final price after a free inspection of your roof.</p></div>
+            <span class="why-num" aria-hidden="true">02</span>
+            <h3>Photos and plain English</h3>
+            <p class="why-quote">“showed me photos of the damage and explained everything clearly”</p>
+            <p class="why-src">Maria G. · Sample review</p>
           </li>
           <li>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-            <div><h3>Local to Dallas</h3><p>We work in Dallas and the surrounding cities listed below.</p></div>
+            <span class="why-num" aria-hidden="true">03</span>
+            <h3>No-surprise pricing</h3>
+            <p class="why-quote">“The online estimate was close to the final quote.”</p>
+            <p class="why-src">James T. · Sample review</p>
           </li>
           <li>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-            <div><h3>Call or text — your choice</h3><p>At work all day? Send a text and we'll reply when it suits you.</p></div>
+            <span class="why-num" aria-hidden="true">04</span>
+            <h3>Tidy and on schedule</h3>
+            <p class="why-quote">“The crew was tidy and finished on schedule.”</p>
+            <p class="why-src">James T. · Sample review</p>
           </li>
         </ul>
       </div>
     </section>
 
     <!-- REVIEWS -->
-    <section id="reviews" aria-labelledby="reviews-title">
+    <section class="reviews-sec" id="reviews" aria-labelledby="reviews-title">
       <div class="wrap">
-        <h2 id="reviews-title">Google reviews</h2>
-        <div class="rating-summary">
-          <p class="rating-big">4.8</p>
-          <div>
+        <p class="kicker">Google reviews</p>
+        <h2 id="reviews-title">Rated 4.8 by Dallas homeowners</h2>
+        <!-- TODO: Google Maps URL — replace href="#reviews" with the client's Google Maps listing URL -->
+        <a class="rating-summary" href="#reviews">
+          <span class="rating-big">4.8</span>
+          <span>
             <span class="stars stars-lg" role="img" aria-label="Rated 4.8 out of 5"><span class="stars-fill" style="width:96%"></span></span>
-            <p class="rating-count">Based on 127 Google reviews</p>
-          </div>
-        </div>
+            <span class="rating-count">Based on 127 Google reviews</span>
+          </span>
+        </a>
         <ul class="reviews">
           <li class="review">
-            <p class="review-tag">Sample review</p>
-            <span class="stars" role="img" aria-label="5 out of 5 stars"><span class="stars-fill" style="width:100%"></span></span>
+            <div class="review-top">
+              <span class="stars" role="img" aria-label="5 out of 5 stars"><span class="stars-fill" style="width:100%"></span></span>
+              <span class="review-tag">Sample review</span>
+            </div>
             <blockquote><p>“They came out the day after the hail storm, showed me photos of the damage and explained everything clearly.”</p></blockquote>
-            <p class="review-name">— Maria G.</p>
+            <p class="review-name">Maria G.</p>
           </li>
           <li class="review">
-            <p class="review-tag">Sample review</p>
-            <span class="stars" role="img" aria-label="5 out of 5 stars"><span class="stars-fill" style="width:100%"></span></span>
+            <div class="review-top">
+              <span class="stars" role="img" aria-label="5 out of 5 stars"><span class="stars-fill" style="width:100%"></span></span>
+              <span class="review-tag">Sample review</span>
+            </div>
             <blockquote><p>“The online estimate was close to the final quote. The crew was tidy and finished on schedule.”</p></blockquote>
-            <p class="review-name">— James T.</p>
+            <p class="review-name">James T.</p>
           </li>
           <li class="review">
-            <p class="review-tag">Sample review</p>
-            <span class="stars" role="img" aria-label="5 out of 5 stars"><span class="stars-fill" style="width:100%"></span></span>
+            <div class="review-top">
+              <span class="stars" role="img" aria-label="5 out of 5 stars"><span class="stars-fill" style="width:100%"></span></span>
+              <span class="review-tag">Sample review</span>
+            </div>
             <blockquote><p>“Fixed a leak around our chimney that two other companies missed. Easy to reach by text.”</p></blockquote>
-            <p class="review-name">— Denise R.</p>
+            <p class="review-name">Denise R.</p>
           </li>
         </ul>
       </div>
     </section>
 
-    <!-- SERVICE AREAS -->
-    <section class="alt" id="areas" aria-labelledby="areas-title">
-      <div class="wrap">
-        <h2 id="areas-title">Service areas</h2>
-        <p class="section-intro">Based in <strong>Dallas, TX</strong>, serving homes in Dallas and nearby areas:</p>
-        <ul class="areas">
-          <li class="area-main">Dallas</li>
-          <li>Irving</li>
-          <li>Garland</li>
-          <li>Mesquite</li>
-          <li>Richardson</li>
-          <li>Plano</li>
-          <li>Carrollton</li>
-          <li>Grand Prairie</li>
-          <li>Farmers Branch</li>
-          <li>University Park</li>
-        </ul>
-        <p class="areas-note">Not sure if we cover your street? Call or text and ask.</p>
+    <!-- SERVICE AREAS + HOURS -->
+    <section class="areas-sec" id="areas" aria-labelledby="areas-title">
+      <div class="wrap areas-grid">
+        <div>
+          <p class="kicker">Service area</p>
+          <h2 id="areas-title">Dallas and nearby cities</h2>
+          <h3 class="areas-h">Dallas neighborhoods</h3>
+          <ul class="areas">
+            <li class="area-main">Dallas</li>
+            <li>Lake Highlands</li>
+            <li>Lakewood</li>
+            <li>East Dallas</li>
+            <li>Preston Hollow</li>
+            <li>Oak Cliff</li>
+            <li>Kessler Park</li>
+            <li>Far North Dallas</li>
+          </ul>
+          <h3 class="areas-h">Nearby cities</h3>
+          <ul class="areas">
+            <li>Irving</li>
+            <li>Garland</li>
+            <li>Mesquite</li>
+            <li>Richardson</li>
+            <li>Plano</li>
+            <li>Carrollton</li>
+            <li>Grand Prairie</li>
+            <li>Farmers Branch</li>
+            <li>University Park</li>
+            <li>Highland Park</li>
+          </ul>
+          <p class="areas-note">Not sure if we cover your street? Call or text and ask.</p>
+        </div>
+        <div class="hours-card">
+          <h3>Opening hours</h3>
+          <dl class="hours">
+            <div><dt>Monday–Friday</dt><dd>7:00am – 6:00pm</dd></div>
+            <div><dt>Saturday</dt><dd>8:00am – 1:00pm</dd></div>
+            <div><dt>Sunday</dt><dd>Closed</dd></div>
+          </dl>
+          <p class="hours-note">Outside these hours? Text us your address and a photo of the problem.</p>
+          <a class="btn btn-primary btn-block" href="tel:+12145550100">Call (214) 555-0100</a>
+        </div>
       </div>
     </section>
 
     <!-- FAQ -->
-    <section id="faq" aria-labelledby="faq-title">
+    <section class="faq-sec" id="faq" aria-labelledby="faq-title">
       <div class="wrap">
-        <h2 id="faq-title">Frequently asked questions</h2>
+        <p class="kicker">FAQ</p>
+        <h2 id="faq-title">Questions Dallas homeowners ask</h2>
         <div class="faq">
           <details>
             <summary>How accurate is the instant estimate?</summary>
-            <p>It gives you a realistic price range based on the type of job, roof size, material and timing. Every roof is different, so the final price is confirmed after a free inspection.</p>
+            <p>It gives you a realistic price range based on the job, roof size, material, height and timing. Every roof is different, so the final price is confirmed after a free inspection.</p>
+          </details>
+          <details>
+            <summary>What should I do after a hail storm?</summary>
+            <p>If it's safe, check ceilings for leaks and look for dented gutters, cracked shingles or granules collecting at your downspouts. Please don't climb onto the roof yourself — call or text us to book an inspection.</p>
           </details>
           <details>
             <summary>What happens after I send my details?</summary>
             <p>We'll call you at the time you chose to talk through your job and arrange a free inspection at a time that works for you.</p>
           </details>
           <details>
-            <summary>What should I do after a hail storm?</summary>
-            <p>If it's safe, look for leaks indoors, dented gutters or shingle granules collecting at your downspouts. Please don't climb onto the roof yourself — call or text us to book an inspection.</p>
-          </details>
-          <details>
-            <summary>Which areas do you serve?</summary>
-            <p>Dallas and nearby areas including Irving, Garland, Mesquite, Richardson, Plano, Carrollton, Grand Prairie, Farmers Branch and University Park.</p>
+            <summary>Which areas do you cover?</summary>
+            <p>Dallas — including Lake Highlands, Lakewood, East Dallas, Preston Hollow, Oak Cliff, Kessler Park and Far North Dallas — plus Irving, Garland, Mesquite, Richardson, Plano, Carrollton, Grand Prairie, Farmers Branch, University Park and Highland Park.</p>
           </details>
         </div>
       </div>
@@ -344,12 +461,22 @@
   </main>
 
   <footer class="site-footer">
-    <div class="wrap">
-      <p class="footer-name">Lone Star Sample Roofing</p>
-      <p>Dallas, TX</p>
-      <p><a href="tel:+12145550100">(214) 555-0100</a></p>
-      <p class="footer-small">Fictional business used for demonstration purposes.</p>
-      <p class="footer-credit">Demo by Codibot Web Studio</p>
+    <div class="wrap footer-grid">
+      <div>
+        <p class="footer-name">Lone Star Sample Roofing</p>
+        <p>Roof repair, hail damage, new roofs &amp; gutters</p>
+        <p>Dallas, TX</p>
+        <p><a href="tel:+12145550100">(214) 555-0100</a></p>
+      </div>
+      <div>
+        <p class="footer-h">Hours</p>
+        <p>Mon–Fri 7:00am – 6:00pm</p>
+        <p>Sat 8:00am – 1:00pm · Sun closed</p>
+      </div>
+      <div class="footer-meta">
+        <p class="footer-small">Fictional business used for demonstration purposes. Reviews, hours and prices are samples.</p>
+        <p class="footer-credit">Demo by Codibot Web Studio</p>
+      </div>
     </div>
   </footer>
 
