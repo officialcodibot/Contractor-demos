@@ -7,6 +7,8 @@ Static site repo of mobile-first demo landing pages for US/UK home-service contr
 
 - Plain HTML, CSS and vanilla JS only. No frameworks, no npm, no build step, no bundlers.
 - No external JS libraries. Max one Google Font per page (system font stack is fine too).
+  A "font pairing" therefore means one Google Font + a system stack (e.g. display font for
+  headings, system UI for body), or two system stacks.
 - No stock photos of people. Use CSS / inline SVG for imagery and icons.
 - `netlify.toml` at the root: `publish = "."`, no build command.
 
@@ -35,7 +37,8 @@ Static site repo of mobile-first demo landing pages for US/UK home-service contr
 
 ## Quote calculator rules
 
-- 3–4 tap steps, one question per step, big touch targets (min 48px), real `<button>`s.
+- One question per step, 4–5 tap steps following the trade-specific list in "Design quality bar",
+  big touch targets (min 48px), real `<button>`s.
 - Shows a price **RANGE**, never a single exact price.
 - Always show: "Estimate only — final price confirmed after a free inspection".
 - Then a lead form: name, phone, optional email, ZIP (US) / postcode (UK), best time to call.
@@ -68,9 +71,75 @@ Static site repo of mobile-first demo landing pages for US/UK home-service contr
   "Sample review".
 - Rating and review count only as provided.
 
+## Design quality bar (applies to every demo)
+
+### 1. No two demos look alike
+Before building, choose and **state** a design direction:
+- **Palette** from the business's logo / van / photo colours the user describes; if none, a fitting
+  trade palette. Check every text/background pair against WCAG AA.
+- **Font pairing** (within the one-Google-Font rule above).
+- **One hero layout**: split image/text · bold full-bleed type · card stack · calculator-first.
+- Never reuse the previous demo's palette + font + hero combination. Check the **Design log** at
+  the bottom of this file first, and add a row for every new or redesigned demo.
+
+### 2. Trade-specific calculators (one question per step)
+- **Roofing:** service → roof size → material → stories/pitch → urgency.
+  (Services where material doesn't matter, e.g. gutters, may skip the material step.)
+- **Plumbing:** job type (leak, blocked drain, water heater/boiler, bathroom, emergency) →
+  property type → urgency → after-hours toggle.
+- **HVAC:** service (AC repair, new system, furnace/boiler, tune-up plan) → home size →
+  system age → urgency.
+- **UK:** say *boiler*, never *furnace*; "postcode"; prices in £ and labelled "inc. VAT";
+  UK spelling (storeys, colour, centre). US: "stories", "ZIP code", $.
+- Every multiplier/price for these steps lives in the commented config object in `script.js`.
+
+### 3. Local copy
+- Mention real neighbourhoods/districts of the main city and nearby towns.
+- Speak to local pain points (e.g. hail and spring storms in Texas, damp and heavy rain in the UK,
+  frozen pipes in the Midwest, summer heat on AC units in the South).
+- Pull the recurring themes from the real reviews the user pastes (punctual, tidy, fair price…)
+  into headlines and selling points. When a selling point comes from a review, attribute or quote
+  it exactly — don't turn a review into an invented guarantee.
+
+### 4. Feel premium
+- Progress bar in the calculator, smooth step transitions, animated price-range reveal.
+- All motion off under `prefers-reduced-motion: reduce` (CSS and JS).
+- Real buttons, generous spacing, crisp inline SVG icons (consistent stroke width).
+- Price animations must not spam screen readers: animate an `aria-hidden` copy and put the final
+  text in the `aria-live` region.
+
+### 5. Trust
+- Google rating badge (rating + count as provided) linking to the business's Google Maps URL
+  provided by the user. If no URL is provided (fictional/sample demos), link to `#reviews` and
+  leave an HTML comment `<!-- TODO: Google Maps URL -->`. Never guess a Maps URL.
+- `LocalBusiness` JSON-LD (most specific subtype: `RoofingContractor`, `Plumber`, `HVACBusiness`)
+  with name, phone, locality, `areaServed` and `openingHoursSpecification`, matching the visible
+  page exactly. No `aggregateRating`/`review` in the schema (self-serving review markup).
+- Clear opening hours and service area visible on the page. Hours only as provided by the user
+  (fictional demos may use sample hours, since the whole business is labelled fictional).
+
+### 6. Speed
+- Total page weight (HTML + CSS + JS + fonts) under **200 KB**.
+- No external JS. Load only the font weights used, with `display=swap`.
+- Lighthouse mobile score **90+** (performance, accessibility, best practices).
+
+### 7. Final review (before finishing every demo)
+1. Review at 375px **twice**: once as a picky homeowner (is it clear, trustworthy, fast to a
+   price, easy to call/text?), once as the business owner (does it sound like my business,
+   are the leads useful, is anything wrong or over-promised?).
+2. List **3 improvements**, apply them.
+3. Report the design direction in **one line**, e.g.
+   `Direction: <palette> · <font pairing> · <hero layout>`.
+
 ## Design checklist before committing
 
 - Design at 375px first, then enhance with `min-width` media queries.
 - Check every changed page at 375px width (no horizontal scroll, bottom bar doesn't cover content,
   calculator usable one-handed).
 - Fast: inline SVG, no images where CSS will do, `defer` scripts, `font-display: swap`.
+
+## Design log (check before choosing a direction; add a row per demo)
+
+| Demo folder | Palette | Fonts | Hero layout |
+|---|---|---|---|
+| `sample-roofing-dallas` | Storm charcoal `#1c1f22` · brick red `#b3261e` · limestone `#f5f0e8` | Barlow Condensed 700 (headings) + system UI | Calculator-first |
