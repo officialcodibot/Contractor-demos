@@ -40,7 +40,12 @@ Static site repo of mobile-first demo landing pages for US/UK home-service contr
 - One question per step, 4–5 tap steps following the trade-specific list in "Design quality bar",
   big touch targets (min 48px), real `<button>`s.
 - Shows a price **RANGE**, never a single exact price.
-- Always show: "Estimate only — final price confirmed after a free inspection".
+- Always show an "estimate only" note next to the range:
+  - **Roofing:** "Estimate only — final price confirmed after a free inspection".
+  - **HVAC and plumbing:** "Estimate only — final price confirmed after an on-site visit"
+    (may name the business, e.g. "Final price confirmed once Golden has taken a look").
+    These trades usually charge a call-out fee, so **never promise a free inspection,
+    free visit or free call-out** for HVAC or plumbing unless the user says the client offers one.
 - Then a lead form: name, phone, optional email, ZIP (US) / postcode (UK), best time to call.
   - Netlify Forms: `data-netlify="true"`, a **unique form name per client**
     (e.g. `quote-<business-slug>-<city-slug>`), honeypot field (`netlify-honeypot="bot-field"`).
@@ -146,3 +151,4 @@ Before building, choose and **state** a design direction:
 | `leeds-and-district-roofing` | Van navy `#0f2747` · white `#ffffff` · warm amber `#f5a524` (ice `#eef3f9` sections) | Bricolage Grotesque 700 (headings) + system UI | Split text / illustration (SVG Leeds terraced rooftops in rain) |
 | `one-way-roofing-owasso` | Truck black `#0c0c0d` · signal red `#d41f26` (bright `#ff5a5f` on black) · white `#ffffff` (steel `#f1f2f4` sections) | Archivo Black 400 (headings) + system UI | Bold full-bleed type (giant headline + edge-to-edge red "ROOFING" truck lettering band) |
 | `promax-roofing-okc` | Evergreen `#0f3b32` · wheat gold `#e8b64c` · cream `#f7f2e7` (mint `#e3eee8` tints) | DM Serif Display 400 (headings) + system UI | Card stack (rotated review/rating cards beside the headline) |
+| `golden-air-tulsa` | Deep charcoal `#16171a` · warm gold `#e8b23a` · icy blue `#9fd7f2` (ice tint `#ebf6fc` sections, cold-to-warm ice→gold gradient rules) | Sora 700 (headings, gold uppercase wordmark) + system UI | Calculator-first (headline + live calculator side by side on desktop, stacked on mobile) |
