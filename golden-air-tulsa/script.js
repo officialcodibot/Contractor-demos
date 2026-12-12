@@ -347,7 +347,7 @@ const BUSINESS = {
     animateIn(resultWrap, 'is-revealed');
     animateRange(rg[0], rg[1], s.roundTo);
     liveEl.textContent = 'Your estimated price range: ' + money(rg[0]) + ' to ' + money(rg[1]) +
-      '. Estimate only — final price confirmed after a free inspection.' +
+      '. Estimate only. Final price confirmed once Golden has taken a look.' +
       (urgent ? ' ' + BUSINESS.urgentText.replace(/\.$/, ': ') + BUSINESS.phoneDisplay + '.' : '') +
       (showAge ? ' ' + BUSINESS.ageNote : '');
 

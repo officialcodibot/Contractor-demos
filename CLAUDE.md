@@ -40,7 +40,12 @@ Static site repo of mobile-first demo landing pages for US/UK home-service contr
 - One question per step, 4–5 tap steps following the trade-specific list in "Design quality bar",
   big touch targets (min 48px), real `<button>`s.
 - Shows a price **RANGE**, never a single exact price.
-- Always show: "Estimate only — final price confirmed after a free inspection".
+- Always show an "estimate only" note next to the range:
+  - **Roofing:** "Estimate only — final price confirmed after a free inspection".
+  - **HVAC and plumbing:** "Estimate only — final price confirmed after an on-site visit"
+    (may name the business, e.g. "Final price confirmed once Golden has taken a look").
+    These trades usually charge a call-out fee, so **never promise a free inspection,
+    free visit or free call-out** for HVAC or plumbing unless the user says the client offers one.
 - Then a lead form: name, phone, optional email, ZIP (US) / postcode (UK), best time to call.
   - Netlify Forms: `data-netlify="true"`, a **unique form name per client**
     (e.g. `quote-<business-slug>-<city-slug>`), honeypot field (`netlify-honeypot="bot-field"`).
