@@ -143,3 +143,4 @@ Before building, choose and **state** a design direction:
 | Demo folder | Palette | Fonts | Hero layout |
 |---|---|---|---|
 | `sample-roofing-dallas` | Storm charcoal `#1c1f22` · brick red `#b3261e` · limestone `#f5f0e8` | Barlow Condensed 700 (headings) + system UI | Calculator-first |
+| `leeds-and-district-roofing` | Van navy `#0f2747` · white `#ffffff` · warm amber `#f5a524` (ice `#eef3f9` sections) | Bricolage Grotesque 700 (headings) + system UI | Split text / illustration (SVG Leeds terraced rooftops in rain) |
