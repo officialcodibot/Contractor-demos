@@ -1,5 +1,5 @@
 /* =====================================================================
-   Rotherplumb Ltd – Plumbing & Heating — Rotherham (preview concept)
+   RotherPlumb Ltd — Rotherham (preview concept)
    Instant quote calculator, call-back form, open-now status and the
    bathroom before/after slider
    ===================================================================== */
@@ -123,7 +123,7 @@ const PRICING = {
 
 /* Business details and fixed copy used in messages (no prices here) */
 const BUSINESS = {
-  name: 'Rotherplumb',
+  name: 'RotherPlumb',
   contact: 'Lewis',
   smsNumber: '+447446885887',
   phoneDisplay: '07446 885887',
@@ -281,7 +281,7 @@ const BUSINESS = {
   let countFrame = 0;
   let stepLock = false; // ignore double taps while a step is changing
 
-  const SENT_MSG = 'Thanks! Rotherplumb has your details and will call you back at the time you chose. ' +
+  const SENT_MSG = 'Thanks! RotherPlumb has your details and will call you back at the time you chose. ' +
     'In a hurry? Call or text ' + BUSINESS.phoneDisplay + ' and ask for Lewis.';
 
   /* ---------- helpers ---------- */

@@ -167,7 +167,9 @@ section[id], .calc-card, .form-card { scroll-margin-top: 48px; }
 .hero-sub { font-size: 1.15rem; line-height: 1.5; color: var(--soft); margin: 0 0 24px; max-width: 34ch; }
 .hero-ctas { display: grid; gap: 12px; }
 .hero-open { display: flex; align-items: center; gap: 10px; margin: 18px 0 0; font-weight: 600; font-size: .95rem; color: var(--cream); }
-.open-dot { width: 10px; height: 10px; border-radius: 50%; background: #5fd39a; box-shadow: 0 0 0 4px rgba(95, 211, 154, .2); flex: none; }
+/* Open/closed dot: hollow until the script knows the time in Oklahoma City */
+.open-dot { width: 10px; height: 10px; border-radius: 50%; background: transparent; box-shadow: inset 0 0 0 2px var(--soft); flex: none; }
+.is-open .open-dot { background: #5fd39a; box-shadow: 0 0 0 4px rgba(95, 211, 154, .2); }
 
 /* the stack */
 .stack { list-style: none; margin: 36px 0 0; padding: 0 6px; display: grid; }
@@ -379,7 +381,9 @@ section[id], .calc-card, .form-card { scroll-margin-top: 48px; }
 .hours-card { background: var(--green); color: var(--cream); border-radius: var(--radius); padding: 24px 20px; }
 .hours-card h3 { font-family: var(--display); font-weight: 400; font-size: 1.6rem; margin: 0 0 10px; }
 .hours-big { display: flex; align-items: center; gap: 10px; margin: 0; font-weight: 700; font-size: 1.15rem; }
-.hours-note { margin: 4px 0 18px; color: var(--soft); }
+.hours-table { width: 100%; margin: 12px 0 18px; border-collapse: collapse; color: var(--soft); }
+.hours-table th, .hours-table td { padding: 6px 0; border-bottom: 1px solid rgba(255,255,255,.14); text-align: left; font-weight: 400; }
+.hours-table td { text-align: right; color: var(--cream); font-weight: 600; }
 .hours-btns { display: grid; gap: 10px; margin-bottom: 18px; }
 .hours-addr { color: var(--soft); font-size: .95rem; }
 
