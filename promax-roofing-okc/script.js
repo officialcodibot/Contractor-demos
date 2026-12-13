@@ -122,7 +122,78 @@ const BUSINESS = {
   name: 'Promax Roofing',
   smsNumber: '+14052481992',
   phoneDisplay: '(405) 248-1992',
+  // Open/closed badge always uses the business's own clock (Oklahoma City),
+  // never the visitor's.
+  timeZone: 'America/Chicago',
+  // Opening hours by day (0 = Sunday). Must match the page and the JSON-LD.
+  hours: {
+    0: null,
+    1: ['08:00', '18:00'], 2: ['08:00', '18:00'], 3: ['08:00', '18:00'],
+    4: ['08:00', '18:00'], 5: ['08:00', '18:00'], 6: ['08:00', '18:00'],
+  },
 };
+
+/* ---------- Open now / closed (Oklahoma City time) ---------- */
+(function () {
+  'use strict';
+
+  const chips = document.querySelectorAll('[data-open-chip]');
+  if (!chips.length) return;
+  const DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+
+  function toMin(hhmm) { const p = hhmm.split(':'); return +p[0] * 60 + +p[1]; }
+  function clock(hhmm) {
+    const p = hhmm.split(':');
+    const h = +p[0];
+    return (h % 12 || 12) + (p[1] === '00' ? '' : ':' + p[1]) + ' ' + (h < 12 ? 'am' : 'pm');
+  }
+
+  function businessNow() {
+    try {
+      const parts = new Intl.DateTimeFormat('en-US', {
+        timeZone: BUSINESS.timeZone, weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
+      }).formatToParts(new Date());
+      const get = function (t) { return (parts.find(function (x) { return x.type === t; }) || {}).value; };
+      const day = DAYS.indexOf(get('weekday'));
+      if (day < 0) return null;
+      return { day: day, min: (+get('hour') % 24) * 60 + +get('minute') };
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function openStatus() {
+    const now = businessNow();
+    if (!now) return null;
+    const today = BUSINESS.hours[now.day];
+    if (today && now.min >= toMin(today[0]) && now.min < toMin(today[1])) {
+      return { open: true, text: 'Open now · until ' + clock(today[1]) };
+    }
+    if (today && now.min < toMin(today[0])) {
+      return { open: false, text: 'Closed now · opens ' + clock(today[0]) + ' today' };
+    }
+    for (let i = 1; i <= 7; i++) {
+      const d = (now.day + i) % 7;
+      const h = BUSINESS.hours[d];
+      if (h) {
+        return { open: false, text: 'Closed now · opens ' + (i === 1 ? 'tomorrow' : DAYS[d]) + ' ' + clock(h[0]) };
+      }
+    }
+    return null;
+  }
+
+  function render() {
+    const st = openStatus();
+    if (!st) return; // keep the static hours text
+    chips.forEach(function (el) {
+      el.classList.toggle('is-open', st.open);
+      el.classList.toggle('is-closed', !st.open);
+      el.querySelector('[data-open-status]').textContent = st.text;
+    });
+  }
+  render();
+  setInterval(render, 60000);
+})();
 
 /* ===================================================================== */
 
@@ -163,7 +234,7 @@ const BUSINESS = {
 
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const SENT_MSG = 'Thanks! We\'ve got your details and we\'ll call you at the time you chose to book your free inspection. ' +
-    'Need us sooner? Call or text ' + BUSINESS.phoneDisplay + ' today, we\'re open until 6 pm.';
+    'Need us sooner? Call or text ' + BUSINESS.phoneDisplay + ', Mon–Sat 8 am–6 pm.';
 
   /* ---------- helpers ---------- */
   // Step order depends on the service (hail/storm adds insurance, painting skips material)
@@ -356,7 +427,7 @@ const BUSINESS = {
       '. Estimate only — final price confirmed after a free inspection.' +
       (repairText ? ' ' + repairText : '') +
       (insured ? ' ' + insuranceNote.textContent.trim() : '') +
-      (leaking ? ' Water coming in right now? Call or text ' + BUSINESS.phoneDisplay + ' today.' : '');
+      (leaking ? ' Water coming in right now? Call or text ' + BUSINESS.phoneDisplay + ' now.' : '');
 
     resultWrap.scrollIntoView({ block: 'start', behavior: scrollBehavior() });
     resultWrap.focus({ preventScroll: true });
