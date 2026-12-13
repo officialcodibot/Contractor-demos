@@ -99,9 +99,14 @@
     .price-card li svg { flex: none; margin-top: 4px; color: var(--accent); }
     .price-card .btn-primary { background: var(--accent); color: var(--ink); width: 100%; }
     .price-card .btn-primary:hover { background: #fbbf24; }
+    .price-card .amount-part { white-space: nowrap; }
+    .price-card .amount-region { font-size: 1rem; font-weight: 600; color: #cbd5e1; letter-spacing: 0; }
+    .price-card .amount-sep { color: #94a3b8; font-weight: 400; }
     .price-note { font-size: .9rem; color: #cbd5e1; margin: 12px 0 0; }
 
     .contact-actions { display: grid; gap: 12px; max-width: 420px; }
+    .contact-who { margin: 24px 0 0; color: var(--muted); max-width: 560px; }
+    .contact-who strong { color: var(--ink); }
     .btn-wa { background: #15803d; color: #fff; }
     .btn-wa:hover { background: #166534; }
 
@@ -246,7 +251,7 @@
         <p class="section-intro">One clear price for a complete site. No surprises.</p>
         <div class="price-card">
           <p class="from">From</p>
-          <p class="amount">$___</p>
+          <p class="amount"><span class="amount-part">$497 <span class="amount-region">(US)</span></span> <span class="amount-sep">/</span> <span class="amount-part">£397 <span class="amount-region">(UK)</span></span></p>
           <ul>
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Mobile-first one-page website</li>
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Instant quote calculator with your prices</li>
@@ -264,15 +269,16 @@
         <h2 id="contact-title">Get your free preview</h2>
         <p class="section-intro">Send us your business name, city and phone number. We'll reply with a working preview of your new site.</p>
         <div class="contact-actions">
-          <a class="btn btn-primary" href="mailto:YOUR-EMAIL?subject=Free%20website%20preview">
+          <a class="btn btn-primary" href="mailto:officialcodibot@gmail.com?subject=Free%20website%20preview">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
             Email us
           </a>
-          <a class="btn btn-wa" href="https://wa.me/2348000000000" target="_blank" rel="noopener">
+          <a class="btn btn-wa" href="https://wa.me/2349123412214?text=Hi%20Mubarak%2C%20I%27d%20like%20a%20free%20website%20preview%20for%20my%20business" target="_blank" rel="noopener">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>
             WhatsApp us
           </a>
         </div>
+        <p class="contact-who"><strong>Mubarak</strong> · Codibot Web Studio, a remote web studio working with contractors in the US and UK.</p>
       </div>
     </section>
   </main>
